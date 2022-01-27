@@ -26,3 +26,7 @@ Roadmap aka wishlist of things to cover in the example
 5. Observability
  - [ ] OpenTelemetry addon
  - [ ] logging (structlog?)
+
+6. RPC
+ - [ ] call nameko service
+ - [ ] emit subscription upon receiving nameko event/RPC call
