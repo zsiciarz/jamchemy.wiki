@@ -9,7 +9,7 @@ Roadmap aka wishlist of things to cover in the example
 2. ORM integration 
 
  - [x] SQLAlchemy setup (with SQLite)
- - [ ] alembic
+ - [x] alembic
  - [x] User model 
  - [x] resolver to list all users
  - [ ] mutation to add user
