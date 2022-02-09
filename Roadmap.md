@@ -10,11 +10,12 @@ Roadmap aka wishlist of things to cover in the example
 
  - [x] SQLAlchemy setup (with SQLite)
  - [ ] alembic
- - [ ] User model 
- - [ ] resolvers to list all users
+ - [x] User model 
+ - [x] resolver to list all users
  - [ ] mutation to add user
  - [ ] dataloaders
  - [ ] subscription when user is added
+ - [ ] filtering in resolvers (user search)
  
 3. Authentication
  - [ ] token in HTTP headers
