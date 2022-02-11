@@ -12,7 +12,7 @@ Roadmap aka wishlist of things to cover in the example
  - [x] alembic
  - [x] User model 
  - [x] resolver to list all users
- - [ ] mutation to add user
+ - [x] mutation to add user
  - [ ] dataloaders
  - [ ] subscription when user is added
  - [ ] filtering in resolvers (user search)
