@@ -13,9 +13,10 @@ Roadmap aka wishlist of things to cover in the example
  - [x] User model 
  - [x] resolver to list all users
  - [x] mutation to add user
+ - [x] 1:N relation to users
  - [ ] dataloaders
  - [ ] subscription when user is added
- - [ ] filtering in resolvers (user search)
+ - [x] filtering in resolvers (user search)
  
 3. Authentication
  - [ ] token in HTTP headers
