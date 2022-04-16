@@ -17,6 +17,7 @@ Roadmap aka wishlist of things to cover in the example
  - [ ] dataloaders
  - [ ] subscription when user is added
  - [x] filtering in resolvers (user search)
+ - [ ] Relay? https://github.com/strawberry-graphql/strawberry/issues/1573
  
 3. Authentication
  - [ ] token in HTTP headers
