@@ -15,7 +15,7 @@ Roadmap aka wishlist of things to cover in the example
  - [x] mutation to add user
  - [x] 1:N relation to users
  - [ ] dataloaders
- - [ ] subscription when user is added
+ - [x] subscription when user is added
  - [x] filtering in resolvers (user search)
  - [ ] Relay? https://github.com/strawberry-graphql/strawberry/issues/1573
  
